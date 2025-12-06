@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-birthday-countdown-client-side-solution",
+    "id": "c6d2c962-8a23-45c0-9885-614c527916f2",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.16.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-birthday-countdown description"
+      },
+      "longDescription": {
+        "default": "spfx-birthday-countdown description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-birthday-countdown Feature",
+        "description": "The feature that activates elements of the spfx-birthday-countdown solution.",
+        "id": "eebf01a0-6f83-4695-a233-6c35687b288a",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-birthday-countdown.sppkg"
+  }
+}

@@ -1,0 +1,30 @@
+declare const styles: {
+    birthdayCountdown: string;
+    header: string;
+    titleRow: string;
+    emoji: string;
+    title: string;
+    subtitle: string;
+    cards: string;
+    emptyState: string;
+    card: string;
+    cardHeader: string;
+    avatar: string;
+    cardHeaderText: string;
+    cardName: string;
+    cardDate: string;
+    countdownRow: string;
+    countdownLabel: string;
+    countdownValue: string;
+    ageRow: string;
+    ageLabel: string;
+    ageValue: string;
+    progressBarOuter: string;
+    progressBarInner: string;
+    errorText: string;
+    footerNote: string;
+    footerChip: string;
+    footerChipDot: string;
+};
+export default styles;
+//# sourceMappingURL=BirthdayCountdown.module.scss.d.ts.map

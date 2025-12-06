@@ -1,0 +1,1 @@
+{"version":3,"file":"IBirthdayCountdownProps.d.ts","sourceRoot":"","sources":["../../../../src/webparts/birthdayCountdown/components/IBirthdayCountdownProps.ts"],"names":[],"mappings":"AAEA,OAAO,EAAE,SAAS,EAAE,MAAM,aAAa,CAAC;AAExC,MAAM,WAAW,uBAAuB;IACtC,KAAK,EAAE,MAAM,CAAC;IACd,SAAS,EAAE,SAAS,EAAE,CAAC;CACxB"}

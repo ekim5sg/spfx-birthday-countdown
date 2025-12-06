@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "birthday-countdown-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/birthdayCountdown/BirthdayCountdownWebPart.js",
+          "manifest": "./src/webparts/birthdayCountdown/BirthdayCountdownWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "BirthdayCountdownWebPartStrings": "lib/webparts/birthdayCountdown/loc/{locale}.js"
+  }
+}

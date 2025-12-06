@@ -1,0 +1,217 @@
+// src/webparts/birthdayCountdown/components/BirthdayCountdown.module.scss
+
+.birthdayCountdown {
+  position: relative;
+  background: radial-gradient(circle at top, #1e3a8a 0%, #020617 45%, #020617 100%);
+  color: #f9fafb;
+  padding: 16px 20px;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  overflow: hidden;
+}
+
+/* Subtle starfield overlay */
+.birthdayCountdown::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.45;
+  background-image:
+    radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.22) 0, transparent 3px),
+    radial-gradient(circle at 75% 30%, rgba(255, 255, 255, 0.18) 0, transparent 3px),
+    radial-gradient(circle at 40% 80%, rgba(255, 255, 255, 0.15) 0, transparent 3px);
+  pointer-events: none;
+}
+
+.header {
+  position: relative;
+  margin-bottom: 16px;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.emoji {
+  font-size: 26px;
+  filter: drop-shadow(0 0 6px rgba(253, 224, 71, 0.8));
+}
+
+.title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.subtitle {
+  margin: 4px 0 0 0;
+  font-size: 13px;
+  color: #cbd5f5;
+}
+
+.cards {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+  z-index: 1;
+}
+
+.emptyState {
+  border-radius: 14px;
+  border: 1px dashed rgba(191, 219, 254, 0.7);
+  padding: 14px;
+  font-size: 13px;
+  color: #e5e7eb;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(6px);
+
+  code {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 1px 4px;
+    border-radius: 4px;
+    font-size: 12px;
+  }
+}
+
+.card {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.96), rgba(15, 23, 42, 0.85));
+  border-radius: 16px;
+  padding: 12px 14px;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  box-shadow: 0 12px 25px rgba(15, 23, 42, 0.9);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(248, 250, 252, 0.6);
+  flex-shrink: 0;
+  background: radial-gradient(circle at 30% 30%, #f9fafb 0, #0f172a 55%);
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cardHeaderText {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cardName {
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.cardDate {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.countdownRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 4px;
+}
+
+.countdownLabel {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.countdownValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fbbf24;
+  text-shadow: 0 0 6px rgba(250, 204, 21, 0.7);
+}
+
+/* Age row */
+.ageRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-top: 2px;
+}
+
+.ageLabel {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.ageValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: #34d399;
+}
+
+.progressBarOuter {
+  margin-top: 8px;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.85);
+  overflow: hidden;
+  box-shadow: 0 0 8px rgba(59, 130, 246, 0.7);
+}
+
+.progressBarInner {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, #4ade80, #facc15, #fb923c, #f97316);
+  transition: width 0.3s ease-out;
+}
+
+.errorText {
+  margin-top: 6px;
+  font-size: 11px;
+  color: #fecaca;
+}
+
+.footerNote {
+  position: relative;
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.footerChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  font-size: 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(191, 219, 254, 0.7);
+  background: rgba(15, 23, 42, 0.8);
+  color: #e5e7eb;
+  backdrop-filter: blur(6px);
+}
+
+.footerChipDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #22c55e;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.9);
+}
